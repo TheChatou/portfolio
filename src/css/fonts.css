@@ -1,0 +1,456 @@
+/* =========================
+   SHARPE — SANS-SERIF (UI / TITLES)
+   ========================= */
+
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeTh_PERSONAL.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeThIt_PERSONAL.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeLi_PERSONAL.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeLiIt_PERSONAL.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeMe_PERSONAL.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeMeIt_PERSONAL.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeBo_PERSONAL.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeBoIt_PERSONAL.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeBl_PERSONAL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sharpe";
+  src: url("/fonts/Sharpe/SharpeBlIt_PERSONAL.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* =========================
+   BARCODENO / ARCADE — DISPLAY
+   ========================= */
+
+@font-face {
+  font-family: "Barcade";
+  src: url("/fonts/barcadenobar.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Barcade";
+  src: url("/fonts/barcadenobarital.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Barcade";
+  src: url("/fonts/barcadnobarbold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Barcade";
+  src: url("/fonts/barcadnobarboldital.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* =========================
+   SERIF / PRINT / DECORATIVE
+   ========================= */
+
+@font-face {
+  font-family: "LaPresse";
+  src: url("/fonts/LaPresse.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "HandPress";
+  src: url("/fonts/HandPrintingPress_Meshed_demo.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "HandPressStencil";
+  src: url("/fonts/HandPrintingPress_Stencil_demo.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium/GenR102.TTF") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium/GenI102.TTF") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium/GenAR102.TTF") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gentium";
+  src: url("/fonts/Gentium/GenAI102.TTF") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* =========================
+   SCRIPT / ACCENTS
+   ========================= */
+
+@font-face {
+  font-family: "HelloGorgeous";
+  src: url("/fonts/HelloGorgeous-Print.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "HelloGorgeous";
+  src: url("/fonts/HelloGorgeous-Script.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "SuperRetro";
+  src: url("/fonts/Super Retro M54.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================
+   PIXEL / MONO
+   ========================= */
+   @font-face {
+  font-family: "AlienSkyline";
+  src: url("/fonts/Alien Skyline.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AlienSkyline";
+  src: url("/fonts/Alien Skyline Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "CooperBits";
+  src: url("/fonts/CooperBits.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GalaxyMonkey";
+  src: url("/fonts/galaxymonkey.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "VeniceClassic";
+  src: url("/fonts/VeniceClassic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Pixel16x8Mono";
+  src: url("/fonts/16x8pxl-mono.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Pixel16x8Sans";
+  src: url("/fonts/16x8pxl-sans.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AthensClassic";
+  src: url("/fonts/AthensClassic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Dico";
+  src: url("/fonts/Dico.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "NotJamSerif11";
+  src: url("/fonts/NotJamSerif11.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Piacevoli";
+  src: url("/fonts/Piacevoli.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "UpheavalPro";
+  src: url("/fonts/UpheavalPro.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PixeArG";
+  src: url("/fonts/PIXEARG_.TTF") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PixeAb";
+  src: url("/fonts/PIXEAB__.TTF") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "EightBitHUD";
+  src: url("/fonts/8-bit-hud.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================
+   SILKSCREEN — PIXEL UI / HUD
+   ========================= */
+
+@font-face {
+  font-family: "SilkScreen";
+  src: url("/fonts/SilkScreen/slkscr.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SilkScreen";
+  src: url("/fonts/SilkScreen/slkscrb.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SilkScreen";
+  src: url("/fonts/SilkScreen/slkscre.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: expanded;
+}
+
+@font-face {
+  font-family: "SilkScreen";
+  src: url("/fonts/SilkScreen/slkscreb.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-stretch: expanded;
+}
+
+
+
+/* =========================
+   TYPO TOKENS (VARS)
+   ========================= */
+
+@layer base {
+  :root {
+    /* Mega title / Hero */
+    --font-hero: "CooperBits", system-ui, sans-serif;
+
+    --font-sub: "PixeArG", system-ui, sans-serif;
+
+    --font-sub2: "AthensClassic", system-ui, sans-serif;
+
+    /* Titres "normaux" */
+    --font-heading: "EightBitHUD", system-ui, sans-serif;
+
+    /* Texte courant (avec ital/weights via tes fichiers Sharpe) */
+    --font-body: "Dico", Georgia, serif;
+
+    --font-list: "VeniceClassic", Georgia ,serif;
+
+    /* Boutons / UI */
+    --font-button: "SilkScreen", system-ui, sans-serif;
+
+    /* Légendes / captions */
+    --font-caption: "NotJamSerif11", Georgia, serif;
+
+    /* Titres de section (uppercase fin sans serif) */
+    --font-section: "Sharpe", system-ui, sans-serif;
+  }
+
+  /* Default body font */
+  html {
+    font-family: var(--font-body);
+    font-weight: 500; /* SharpeMe */
+  }
+
+  /* Titres standards */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  /* UI / forms */
+  button,
+  input,
+  textarea,
+  label,
+  nav {
+    font-family: var(--font-button);
+  }
+}
+
+/* =========================
+   UTILITIES (CLASSES)
+   ========================= */
+
+@layer utilities {
+  .font-hero {
+    font-family: var(--font-hero);
+  }
+
+  .font-sub {
+    font-family: var(--font-sub);
+  }
+
+  .font-sub2 {
+    font-family: var(--font-sub2);
+  }
+
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .font-list {
+    font-family: var(--font-list);
+  }
+
+  .font-button {
+    font-family: var(--font-button);
+  }
+
+  .font-caption {
+    font-family: var(--font-caption);
+  }
+
+  /* Titres de section: uppercase fin + tracking */
+  .font-section {
+    font-family: var(--font-section);
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-weight: 300; /* SharpeLi */
+  }
+}
+
+/* =========================
+   BUTTON STYLE (COMPOSANT)
+   ========================= */
+
+@layer components {
+  .btn {
+    font-family: var(--font-button);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    padding: 0.65rem 0.95rem;
+    border: 1px solid rgb(255 255 255 / 0.25);
+    background: rgb(0 0 0 / 0.6);
+    color: white;
+    transition: transform 120ms ease, background-color 120ms ease,
+      border-color 120ms ease;
+  }
+
+  .btn:hover {
+    background: rgb(255 255 255 / 0.08);
+    border-color: rgb(255 255 255 / 0.4);
+  }
+
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
