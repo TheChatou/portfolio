@@ -4,57 +4,81 @@ import { SectionTitle } from "../components/SectionTitle";
 export function About() {
   return (
     <Section id="about">
-      <SectionTitle title="About Me" align="left" />
+      <SectionTitle title="Presentation" align="left" />
 
-      <div className="mt-12 flex justify-center">
-        <div className="w-full max-w-6xl text-center flex flex-col gap-4 font-body">
-          {/* Accroche */}
-          <p className="text-lg md:text-xl font-medium text-black">
-            I am a <span className="font-semibold">Digital Creative — Designer & Developer</span>,
-            shaped by a diversified background that bridges{" "}
-            <span className="font-semibold">
-              visual design, problem-solving, interactive systems, and software development
-            </span>.
-          </p>
+<div className="mt-12 flex justify-center">
+  <div className="w-full max-w-6xl text-center flex flex-col gap-4 font-body">
+    <p className="text-lg md:text-xl font-medium text-black">
+      Je me définis comme{" "}
+      <span className="font-bold">développeur créatif</span>.  
+      Pas par posture, mais parce que c’est la définition la plus honnête de mon parcours :
+      un chemin construit entre design, production concrète et développement.
+    </p>
 
-          {/* Corps */}
-          <p className="text-base md:text-lg text-black/75">
-            Originally trained as a graphic designer and photographer, I started my career in visual
-            creation, working with image, layout, and storytelling as primary tools. Alongside this,
-            I developed a strong interest in interactive projects, combining aesthetics with
-            structure and intent.
-          </p>
+    <p className="text-lg md:text-xl text-black">
+      J’ai commencé par le visuel. Photographie, design graphique, identité visuelle,
+      premières expériences web. J’y ai appris à structurer une idée, raconter une histoire, vendre un produit,
+      faire des choix esthétiques cohérents, et surtout à comprendre que la forme n’a de
+      valeur que si elle sert le fond.
+    </p>
 
-          <p className="text-base md:text-lg text-black/75">
-            I then spent over ten years working in bars, restaurants, and festivals, in France and
-            internationally. This experience shaped my ability to work under pressure, collaborate
-            in teams, manage responsibilities, and deliver polished experiences in demanding
-            environments. After deepening my expertise in cocktail craft and team leadership, I
-            chose to pivot toward a more technical and creative path.
-          </p>
+    <p className="text-lg md:text-xl text-black">
+      Pendant plus de dix ans ensuite, j’ai évolué dans la restauration et l’événementiel,
+      en France et à l’international. Des environnements exigeants, sous pression,
+      profondément humains.  
+      J’y ai occupé des postes à responsabilité : gestion et coordination d’équipes
+      (jusqu’à près de 200 barmans sur des événements de grande ampleur), organisation de
+      plannings, recrutement, logistique et direction d’établissements.
+    </p>
 
-          <p className="text-base md:text-lg text-black/75 leading-relaxed">
-            I recently completed the core curriculum at <span className="font-medium">42 Paris</span>,
-            culminating in a real-time multiplayer web application
-            (<span className="italic">ft_transcendence</span>). On this project, I led the frontend
-            development, designed the platform’s visual identity, and built interactive game modules,
-            focusing on clarity, usability, and real-time user experience.
-          </p>
+    <p className="text-lg md:text-xl text-black">
+      La création y était déjà très présente : concevoir des cocktails et des cartes,
+      adapter une offre à un lieu, une clientèle et des produits, structurer une gamme,
+      une identité, une logique de prix. Toujours la même question en filigrane :{" "}
+      <span className="italic">
+        comment transformer une contrainte en expérience cohérente
+      </span>.
+    </p>
 
-          <p className="text-base md:text-lg text-black/75">
-            My skill set combines technical foundations (C, C++98, HTML/CSS, Docker, Git, embedded
-            programming, 3D modeling with Fusion 360) with creative tools and practices (Adobe
-            Creative Suite, Ableton Live, photography, motion and interactive design).
-          </p>
+    <p className="text-lg md:text-xl text-black leading-relaxed">
+      Une décennie plus tard, je raccroche les wagons avec mon appétence pour l’informatique
+      et la création, en entamant une reconversion à{" "}
+      <span className="font-bold">42 Paris</span> via le peer learning.  
+      J’y ai notamment réalisé un projet de raycasting (
+      <a href="#cub3d" className="font-bold underline underline-offset-4 hover:italic">
+        cub3D
+      </a>
+      ), développé sur mon temps hors cursus un projet embarqué (
+      <a href="#42hero" className="font-bold underline underline-offset-4 hover:italic">
+        42Hero
+      </a>
+      ), et validé le tronc commun avec une application web multijoueur temps réel (
+      <a href="#transcendence" className="font-bold underline underline-offset-4 hover:italic">
+        ft_transcendence
+      </a>
+      ). Sur ce projet final, j’ai pris en charge le frontend, l’identité visuelle et plusieurs
+      modules de jeu interactifs, avec une priorité constante : clarté, cohérence et plaisir
+      d’utilisation.
+    </p>
 
-          <p className="text-base md:text-lg text-black/75">
-            Although I am still early in my developer career, I approach projects with a
-            design-driven mindset, strong curiosity, and a constant desire to learn. I am
-            particularly interested in roles at the intersection of frontend development, UX,
-            interactive systems, and game-oriented experiences.
-          </p>
-        </div>
-      </div>
+    <p className="text-lg md:text-xl text-black">
+      Aujourd’hui, mon bagage combine des bases techniques solides <i>(C, C++98, HTML/CSS,
+      TypeScript, Docker, Git, embarqué, modélisation 3D sur Fusion 360)</i> et une culture
+      créative ancrée <i>(design graphique, narration, systèmes interactifs)</i>, et une forte
+      expérience humaine issue du terrain <i>(management, transmission, recrutement et organisation)</i>.
+    </p>
+
+    <p className="text-lg md:text-xl text-black">
+      Je débute encore officiellement ma carrière de développeur, mais j’aborde chaque
+      projet avec une approche{" "}
+      <span className="font-bold">design-first</span>, une curiosité très assumée et
+      l’envie de comprendre les systèmes en profondeur.  
+      Je m’oriente naturellement vers des rôles à la croisée du frontend, de l’UX, des
+      expériences interactives et du jeu — tout en restant ouvert aux terrains hybrides
+      où le code, la technique et la conception se nourrissent mutuellement.
+    </p>
+  </div>
+</div>
     </Section>
   );
 }

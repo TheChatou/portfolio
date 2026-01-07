@@ -7,7 +7,7 @@ import { Cub3DDetail } from "../components/cub3DDetails";
 import { HighlightPreviewStrip } from "../components/HighlightPreviewStrip";
 
 
-type ProjectId = "transcendence" | "42hero" | "cube3d";
+type ProjectId = "transcendence" | "42hero" | "cub3d";
 
 type Project = {
   id: ProjectId;
@@ -27,34 +27,34 @@ const PROJECTS: Project[] = [
     id: "transcendence",
     title: "ft_transcendence",
     subtitle:
-      "Real-time multiplayer platform. Guided animated tour: onboarding → profile → tournaments → game modules.",
+      "Plateforme multijoueur temps réel. Parcours guidé animé : onboarding → profil → tournois → modules de jeu.",
     align: "right",
     preview: {
-      label: "UI tour • tournaments • game modules",
+      label: "UI tour • tournois • modules de jeu",
       kind: "image",
       src: "/transcendence/prevStrip.png",
     },
   },
   {
     id: "42hero",
-    title: "42Hero (Embedded Arcade)",
+    title: "42Hero",
     subtitle:
-      "Led an embedded arcade cabinet project: Arduino, polyphonic sound, laser-cut + 3D printed build.",
+      "Pilotage d’un projet de borne arcade embarquée : Arduino, son polyphonique, fabrication découpe laser et impression 3D.",
     align: "left",
     preview: {
-      label: "Arduino • polyphony • fabrication",
+      label: "Arduino • polyphonie • fabrication",
       kind: "image",
       src: "/42Hero/prevStrip.png",
     },
   },
   {
-    id: "cube3d",
-    title: "Cube3D — Alice in Wonderland",
+    id: "cub3d",
+    title: "Alic3D",
     subtitle:
-      "Raycasting engine (Wolfenstein-like) with original assets and two levels in an Alice-themed universe.",
+      "Moteur de raycasting (type Wolfenstein) avec assets originaux et deux niveaux dans un univers inspiré par Lewis Carroll.",
     align: "right",
     preview: {
-      label: "Raycasting • assets • 2 levels",
+      label: "Raycasting • assets • 2 niveaux",
       kind: "image",
       src: "/cub3D/prevStrip.png",
     },
@@ -63,7 +63,7 @@ const PROJECTS: Project[] = [
 
 function getHashProject(): ProjectId | null {
   const raw = window.location.hash.replace("#", "").trim();
-  if (raw === "transcendence" || raw === "42hero" || raw === "cube3d") return raw;
+  if (raw === "transcendence" || raw === "42hero" || raw === "cub3d") return raw;
   return null;
 }
 
@@ -73,7 +73,7 @@ export function Highlights() {
   const itemRefs = useRef<Record<ProjectId, HTMLDivElement | null>>({
     transcendence: null,
     "42hero": null,
-    cube3d: null,
+    cub3d: null,
   });
 
   // Open from URL hash
@@ -110,7 +110,7 @@ export function Highlights() {
 
   return (
     <Section id="highlights">
-      <SectionTitle title="Project Highlights" align="right" />
+      <SectionTitle title="Projects recents" align="right" />
 
       <div className="mt-12 flex flex-col gap-6">
         {PROJECTS.map((p) => {
@@ -163,7 +163,7 @@ export function Highlights() {
                   <div className="p-5 md:p-6 border-t border-black/40">
                     {p.id === "transcendence" && <TranscendenceDetail />}
                     {p.id === "42hero" && <Hero42Detail />}
-                    {p.id === "cube3d" && <Cub3DDetail />}
+                    {p.id === "cub3d" && <Cub3DDetail />}
                   </div>
                 </div>
               </div>

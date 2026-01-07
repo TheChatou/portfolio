@@ -48,7 +48,6 @@ export function StepNavigator({ steps, initialStepId, onStepChange }: Props) {
 
   return (
     <div className="flex flex-col gap-6">
-      {/* Timeline */}
       <div className="flex flex-wrap gap-2">
         {steps.map((s, i) => {
           const active = i === index;

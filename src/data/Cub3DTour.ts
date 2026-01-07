@@ -3,27 +3,26 @@ import type { TourStep } from "./types";
 // cub3DTour.ts
 // Same data-shape as transcendenceTour.ts & Hero42Tour.ts — ready to plug into StepNavigator.
 
-
 export const CUB3D_TOUR: TourStep[] = [
   {
     id: "mandatory",
     label: "Mandatory",
-    title: "Mandatory foundations (42 school project)",
+    title: "Fondations mandatory (projet 42)",
     intro:
-      "cub3D is a training project from 42 School: build a Wolfenstein-3D-like raycaster in C with miniLibX, from parsing to real-time rendering. The mandatory part focuses on correctness, robustness, and smooth input handling before any extra features.",
-    focus: ["42 School", "C", "miniLibX", "Parsing", "Raycasting basics", "Robustness"],
+      "cub3D est un projet d’entraînement de l’école 42 : créer un raycaster façon Wolfenstein 3D en C avec miniLibX, du parsing au rendu temps réel. La partie mandatory met l’accent sur la justesse, la robustesse, et des inputs propres avant toute feature “bonus”.",
+    focus: ["École 42", "C", "miniLibX", "Parsing", "Bases raycasting", "Robustesse"],
     myRole: [
-      "Implemented the full mandatory pipeline: .cub parsing, validation, rendering loop, and inputs",
-      "Built the raycasting core + wall texturing by orientation (N/S/E/W) and floor/ceiling colors",
-      "Ensured stable behavior (clean exit, error handling, no surprises during evaluation)",
+      "Implémentation complète du mandatory : parsing .cub, validation, boucle de rendu et inputs",
+      "Raycasting core + texturing des murs par orientation (N/S/E/W) + couleurs sol/plafond",
+      "Stabilité “évaluation-ready” : sorties propres, erreurs propres, zéro surprise le jour J",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/mandatory.mp4",
-        alt: "Mandatory demo video",
+        alt: "Vidéo démo mandatory",
         caption:
-          "Mandatory demo: parsing + movement + rendering stability (the base that makes bonuses even possible).",
+          "Démo mandatory : parsing + déplacements + stabilité du rendu (la base qui rend les bonus possibles).",
         aspect: "1/1",
       },
     ],
@@ -31,22 +30,22 @@ export const CUB3D_TOUR: TourStep[] = [
 
   {
     id: "level1-a",
-    label: "Level 1 — A",
-    title: "Level 1: the garden maze (classic Wolf3D vibe)",
+    label: "Niveau 1 — A",
+    title: "Niveau 1 : le labyrinthe du jardin (vibe Wolf3D classique)",
     intro:
-      "Level 1 is designed as a clean, readable maze: straightforward navigation, sharp silhouettes, and an intentionally classic FPS rhythm. The goal is to showcase a solid raycaster with an art direction that supports clarity.",
-    focus: ["Level design", "DA", "Textures", "Readability", "Navigation"],
+      "Le Niveau 1 est pensé comme un labyrinthe lisible : navigation claire, silhouettes nettes, et un rythme FPS volontairement classique. L’idée : montrer un raycaster solide avec une DA au service de la compréhension.",
+    focus: ["Level design", "DA", "Textures", "Lisibilité", "Navigation"],
     myRole: [
-      "Defined the visual identity: a classic Wolf3D-inspired look reinterpreted through Alice in Wonderland",
-      "Created the level layout and crafted assets to guide the player through the maze",
-      "Polished camera feel and movement to keep the experience smooth and predictable",
+      "Définition de l’identité visuelle : Wolf3D réinterprété à travers Alice au Pays des Merveilles",
+      "Création du layout et des assets pour guider le joueur dans le labyrinthe",
+      "Polish du feeling caméra/mouvement pour une expérience stable et prévisible",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/level1_1_noWM.mp4",
-        alt: "Level 1 video (part 1)",
-        caption: "Level 1 — part 1: entering the maze and establishing the mood.",
+        alt: "Niveau 1 vidéo (partie 1)",
+        caption: "Niveau 1 — partie 1 : entrée dans le labyrinthe et installation de l’ambiance.",
         aspect: "1/1",
       },
     ],
@@ -54,22 +53,22 @@ export const CUB3D_TOUR: TourStep[] = [
 
   {
     id: "level1-b",
-    label: "Level 1 — B",
-    title: "Level 1: spotting the White Rabbit",
+    label: "Niveau 1 — B",
+    title: "Niveau 1 : repérer le Lapin Blanc",
     intro:
-      "The narrative hook: Alice catches a glimpse of the White Rabbit and starts chasing it. It’s still a maze, but with intention—visual cues, pacing, and a clearer sense of direction.",
-    focus: ["Narration", "DA", "Pacing", "Guiding cues"],
+      "Le petit crochet narratif : Alice aperçoit le Lapin Blanc et commence la poursuite. Toujours un labyrinthe, mais avec une intention plus claire : indices visuels, rythme, et direction mieux suggérée.",
+    focus: ["Narration", "DA", "Pacing", "Guidage"],
     myRole: [
-      "Translated the Alice theme into in-game storytelling without breaking the retro FPS constraints",
-      "Designed assets and composition to gently “pull” the player toward the next beat",
-      "Kept the technical base unchanged: no gimmicks, just strong fundamentals supporting the story",
+      "Traduction du thème d’Alice en narration in-game, sans casser les contraintes “FPS rétro”",
+      "Composition et assets pensés pour “tirer” doucement le joueur vers le beat suivant",
+      "Base technique inchangée : pas de gadget, juste des fondamentaux qui servent l’histoire",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/level1_2_noWM.mp4",
-        alt: "Level 1 video (part 2)",
-        caption: "Level 1 — part 2: the chase begins.",
+        alt: "Niveau 1 vidéo (partie 2)",
+        caption: "Niveau 1 — partie 2 : la poursuite commence.",
         aspect: "1/1",
       },
     ],
@@ -77,22 +76,22 @@ export const CUB3D_TOUR: TourStep[] = [
 
   {
     id: "level1-c",
-    label: "Level 1 — C",
-    title: "Level 1: down the rabbit hole",
+    label: "Niveau 1 — C",
+    title: "Niveau 1 : au fond du terrier",
     intro:
-      "The transition moment: from garden labyrinth to the rabbit hole. This is where the project starts to move beyond “a demo map” and becomes a small authored experience.",
-    focus: ["Set-piece", "Transition", "Atmosphere", "Composition"],
+      "Le moment de bascule : du labyrinthe du jardin au terrier du lapin. C’est là que le projet arrête d’être “une map de démo” et commence à ressembler à une petite expérience scénarisée.",
+    focus: ["Set-piece", "Transition", "Atmosphère", "Composition"],
     myRole: [
-      "Designed the transition as a set-piece: simple, effective, and readable in raycast constraints",
-      "Adjusted textures, scale cues, and lighting impression to make the shift feel intentional",
-      "Maintained performance and stability while pushing the presentation a step further",
+      "Conception de la transition comme un set-piece simple, efficace et lisible en contraintes raycast",
+      "Ajustement des textures, repères d’échelle et impression de lumière pour rendre le passage intentionnel",
+      "Maintien des perfs et de la stabilité tout en poussant la mise en scène",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/level1_3_noWM.mp4",
-        alt: "Level 1 video (part 3)",
-        caption: "Level 1 — part 3: entering the rabbit hole.",
+        alt: "Niveau 1 vidéo (partie 3)",
+        caption: "Niveau 1 — partie 3 : entrée dans le terrier.",
         aspect: "1/1",
       },
     ],
@@ -100,22 +99,22 @@ export const CUB3D_TOUR: TourStep[] = [
 
   {
     id: "level2",
-    label: "Level 2",
-    title: "Level 2: trippy room & “DRINK ME” shrink mechanic",
+    label: "Niveau 2",
+    title: "Niveau 2 : pièce “trippy” & séquence “DRINK ME” (shrink)",
     intro:
-      "Level 2 shifts into a more surreal room: Alice finds the “DRINK ME” bottle, shrinks, and must reach the tiny door. This is where raycasting stops being “standard” and starts demanding non-trivial camera/projection handling.",
-    focus: ["Level 2", "Gameplay twist", "Projection", "Math", "Beyond bonus"],
+      "Le Niveau 2 bascule dans le surréel : Alice trouve la bouteille “DRINK ME”, rapetisse, et doit atteindre la petite porte. Ici, le raycasting ne se contente plus d’être “standard” : la caméra / projection demande des choix non triviaux.",
+    focus: ["Niveau 2", "Twist gameplay", "Projection", "Maths", "Au-delà du bonus"],
     myRole: [
-      "Created the full Level 2 art direction and assets (surreal/trippy atmosphere)",
-      "Implemented and tuned the shrink perspective to feel consistent and playable",
-      "Went beyond the subject’s bonus list to support a coherent narrative mechanic",
+      "DA complète du Niveau 2 + création des assets (ambiance surréelle / trippy)",
+      "Implémentation et réglage de la perspective “shrink” pour que ce soit cohérent et jouable",
+      "Débordement volontaire du sujet “bonus” pour servir une mécanique narrative cohérente",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/level2_noWM.mp4",
-        alt: "Level 2 video",
-        caption: "Level 2: DRINK ME → shrink → the tiny door.",
+        alt: "Niveau 2 vidéo",
+        caption: "Niveau 2 : DRINK ME → shrink → la petite porte.",
         aspect: "1/1",
       },
     ],
@@ -123,22 +122,22 @@ export const CUB3D_TOUR: TourStep[] = [
 
   {
     id: "fullscreen-run",
-    label: "Full run",
-    title: "Full run: fail → ASCII recovery → win (evaluation mindset)",
+    label: "Run complet",
+    title: "Run complet : défaite → retour ASCII → victoire (mindset évaluation)",
     intro:
-      "A full-screen capture showing real conditions: a loss, the clean fallback and ASCII return in the terminal, then a victory and the same clean ending. The idea is to demonstrate control, robustness, and evaluation-ready behavior—not just pretty footage.",
-    focus: ["Robustness", "Evaluation-ready", "Error handling", "Terminal/ASCII", "Polish"],
+      "Capture plein écran en conditions réelles : une défaite, le retour propre en ASCII dans le terminal, puis une victoire avec la même sortie clean. Objectif : montrer contrôle, robustesse, et un comportement “évaluation-ready”, pas juste une jolie vidéo.",
+    focus: ["Robustesse", "Évaluation", "Gestion d’erreurs", "Terminal/ASCII", "Polish"],
     myRole: [
-      "Ensured failure states remain clean and understandable (no crashes, no undefined chaos)",
-      "Kept the project aligned with 42 evaluation expectations: stable mandatory first, extras only after",
-      "Delivered a cohesive presentation: the engine, the story, and the technical discipline",
+      "États d’échec propres et compréhensibles (pas de crash, pas de chaos undefined)",
+      "Alignement avec l’exigence 42 : mandatory stable d’abord, extras ensuite",
+      "Présentation cohérente : moteur, narration, et discipline technique",
     ],
     media: [
       {
         kind: "video",
         src: "/cub3D/full_lose_win_noWM.mp4",
-        alt: "Full screen run showing a loss then a win, with ASCII terminal return",
-        caption: "Real run: fail → ASCII terminal → win → ASCII terminal.",
+        alt: "Run complet avec défaite puis victoire, retour ASCII terminal",
+        caption: "Run réel : défaite → terminal ASCII → victoire → terminal ASCII.",
         aspect: "16/9",
       },
     ],

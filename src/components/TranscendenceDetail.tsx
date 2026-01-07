@@ -15,20 +15,25 @@ export function TranscendenceDetail() {
   return (
     <div className="flex flex-col gap-8">
       <div>
-        <h4 className="text-lg font-bold font-sub">The Final School Project</h4>
+        <h4 className="text-lg font-bold font-sub">Le projet final (école 42)</h4>
         <p className="mt-2 text-base text-black/75 max-w-6xl font-body">
-          ft_transcendence is a real-time multiplayer web platform built at 42, combining user profiles, matchmaking, tournaments, and multiple game modules into a single, cohesive experience.
-          Rather than a collection of features, the project focuses on clear user flows, frontend architecture, and interactive systems, from onboarding to live matches.
+          ft_transcendence est une plateforme web multijoueur temps réel développée à 42, qui
+          rassemble profils, matchmaking, tournois et plusieurs modules de jeu dans une expérience
+          cohérente. L’objectif n’était pas d’empiler des features, mais de construire des parcours
+          clairs, une architecture frontend solide, et des interactions fluides — de l’onboarding
+          jusqu’aux matchs en live.
         </p>
-        <h4 className="mt-4 text-lg font-bold font-sub">My Role</h4>
+
+        <h4 className="mt-4 text-lg font-bold font-sub">Mon rôle</h4>
         <p className="mt-2 text-base text-black/75 max-w-6xl whitespace-pre-line font-body">
-          I owned the entire frontend, with a strong focus on UX, visual identity, and interaction design, while also developing key game modules.
-          Designed the global UI and visual identity
-          Built all main frontend flows: auth, profiles, game hub, tournaments
-          Implemented Pong in TypeScript (gameplay, rendering, UI states)
-          Designed and built CrossWord Snake, a second original game module
-          Focused on clarity, consistency, and polished user experience
-          This project reflects my approach to development: design-driven frontend, interactive systems, and game-oriented thinking.
+          J’ai pris en charge l’ensemble du frontend, avec un gros focus UX, identité visuelle et design d’interactions, tout en développant des modules de jeu clés.
+          {"\n"}• Conception de l’UI globale et de l’identité visuelle
+          {"\n"}• Implémentation des parcours principaux : auth, profils, hub de jeux, tournois
+          {"\n"}• Développement de Pong en TypeScript (gameplay, rendu, états UI)
+          {"\n"}• Conception et réalisation de CrossWord Snake, un second module de jeu original
+          {"\n"}• Travail constant sur la cohérence, la clarté et le “polish” (les détails qui font pro)
+          {"\n"}
+          {"\n"}Ce projet résume bien ma manière de bosser : du frontend orienté design, des systèmes interactifs, et une pensée “jeu” quand ça apporte de la valeur.
         </p>
       </div>
 

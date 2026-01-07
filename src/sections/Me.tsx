@@ -9,17 +9,16 @@ export function Me() {
           <h1
             className="
               mx-auto w-[80vw] max-w-5xl
-              text-[clamp(2.2rem,8.5vw,5.2rem)]
+              text-[clamp(2.2rem,6.5vw,4.1rem)]
               tracking-[clamp(0.02em,0.25vw,0.18em)]
               text-center font-bold font-hero leading-none uppercase
               whitespace-normal sm:whitespace-nowrap
             "
           >
-            DIGITAL CREATIVE
+            Développeur créatif
           </h1>
 
           <p className="mt-3 text-center text-base md:text-lg tracking-wide font-sub">
-            Designer &amp; Developer.
           </p>
         </header>
 
@@ -42,16 +41,17 @@ export function Me() {
           </div>
 
           {/* Right side: Name + description */}
-        <div className="flex flex-col gap-4 md:pt-30">
-            <div className="leading-none font-sub2 uppercase tracking-widest">
-              <div className="text-5xl md:text-6xl font-bold mb-1">Félix</div>
-              <div className="text-5xl md:text-6xl font-bold mb-1">[Chatou]</div>
+        <div className="flex flex-col gap-4 md:pt-27 w-50">
+            <div className="leading-none font-sub2 uppercase">
+              <div className="flex text-6xl md:text-7xl font-bold tracking-[0.24em] text-center">
+                FÉLIX
+              </div>
+              <div className="flex text-5xl md:text-6xl font-medium mb-1 tracking-[0.05em]">[Chatou]</div>
               <div className="text-5xl md:text-6xl font-bold mb-1">Coulloud</div>
             </div>
 
-            <p className="max-w-md text-base md:text-xl text-black/75 font-body">
-              Creative developer from 42. I design and build interactive experiences —
-              web, games, and playful systems.
+            <p className="max-w-md text-xl md:text-2xl text-black/75 font-body">
+              Conception et développement d’expériences interactives, du design jusqu’au code.
             </p>
           </div>
         </div>

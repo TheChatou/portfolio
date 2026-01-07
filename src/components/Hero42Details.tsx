@@ -12,23 +12,26 @@ function getInitialStepFromHash(): string | undefined {
 export function Hero42Detail() {
   const initialStepId = getInitialStepFromHash();
 
-  return (
+return (
     <div className="flex flex-col gap-8">
       <div>
-        <h4 className="text-lg font-bold font-sub">The Final School Project</h4>
+        <h4 className="text-lg font-bold font-sub">Le projet embarqué (école 42)</h4>
         <p className="mt-2 text-base text-black/75 max-w-6xl font-body">
-          ft_Hero42 is a real-time multiplayer web platform built at 42, combining user profiles, matchmaking, tournaments, and multiple game modules into a single, cohesive experience.
-          Rather than a collection of features, the project focuses on clear user flows, frontend architecture, and interactive systems, from onboarding to live matches.
+          42Hero est une mini-borne d’arcade rythmique deux joueurs, construite en équipe de trois
+          pour l’inauguration de 42Up (nouveau bâtiment du campus 42 Paris). Boutons, LEDs, son,
+          fabrication : tout devait fonctionner ensemble, et surtout être jouable tout de suite —
+          pas un “prototype qui marche chez moi”.
         </p>
-        <h4 className="mt-4 text-lg font-bold font-sub">My Role</h4>
+
+        <h4 className="mt-4 text-lg font-bold font-sub">Mon rôle</h4>
         <p className="mt-2 text-base text-black/75 max-w-6xl whitespace-pre-line font-body">
-          I owned the entire frontend, with a strong focus on UX, visual identity, and interaction design, while also developing key game modules.
-          Designed the global UI and visual identity
-          Built all main frontend flows: auth, profiles, game hub, tournaments
-          Implemented Pong in TypeScript (gameplay, rendering, UI states)
-          Designed and built CrossWord Snake, a second original game module
-          Focused on clarity, consistency, and polished user experience
-          This project reflects my approach to development: design-driven frontend, interactive systems, and game-oriented thinking.
+          J’ai porté une grosse partie de la direction technique et de l’expérience, avec un focus sur la lisibilité et le feedback temps réel.
+          {"\n"}• Direction du design de la borne + logique de gameplay (states, scoring, timing)
+          {"\n"}• Système musical : adaptation/composition et intégration sur microcontrôleur
+          {"\n"}• UX “physique” : entrées, feedback LEDs, rythme de jeu, clarté pour les spectateurs
+          {"\n"}• Fabrication / intégration : itérations, contraintes réelles, tests (et re-tests)
+          {"\n"}
+          {"\n"}En bref : du frontend… mais avec des fils, de la soudure, et une deadline très réelle.
         </p>
       </div>
 

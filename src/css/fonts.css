@@ -281,6 +281,20 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "WindowsCommandPrompt";
+  src: url("/fonts/windows_command_prompt.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SerifPixel7";
+  src: url("/fonts/serif_pixel-7.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
 /* =========================
    SILKSCREEN — PIXEL UI / HUD
    ========================= */
@@ -315,6 +329,54 @@
   font-stretch: expanded;
 }
 
+/* =========================
+   MODERNDOS — TERMINAL / HUD
+   ========================= */
+
+/* 8x8 */
+@font-face {
+  font-family: "ModernDOS";
+  src: url("/fonts/ModernDOS/ModernDOS8x8.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: normal;
+}
+
+/* 8x14 */
+@font-face {
+  font-family: "ModernDOS";
+  src: url("/fonts/ModernDOS/ModernDOS8x14.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: normal;
+}
+
+/* 8x16 */
+@font-face {
+  font-family: "ModernDOS";
+  src: url("/fonts/ModernDOS/ModernDOS8x16.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: normal;
+}
+
+/* 9x14 */
+@font-face {
+  font-family: "ModernDOS";
+  src: url("/fonts/ModernDOS/ModernDOS9x14.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: expanded;
+}
+
+/* 9x16 */
+@font-face {
+  font-family: "ModernDOS";
+  src: url("/fonts/ModernDOS/ModernDOS9x16.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-stretch: expanded;
+}
 
 
 /* =========================
@@ -334,7 +396,7 @@
     --font-heading: "EightBitHUD", system-ui, sans-serif;
 
     /* Texte courant (avec ital/weights via tes fichiers Sharpe) */
-    --font-body: "Dico", Georgia, serif;
+    --font-body: "SerifPixel7", Georgia, serif;
 
     --font-list: "VeniceClassic", Georgia ,serif;
 
@@ -420,6 +482,13 @@
     letter-spacing: 0.22em;
     font-weight: 300; /* SharpeLi */
   }
+
+  .font-moderndos {
+    font-family: "ModernDOS", monospace;
+    -webkit-font-smoothing: none;
+    font-smooth: never;
+  }
+
 }
 
 /* =========================
