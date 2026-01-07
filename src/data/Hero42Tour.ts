@@ -124,7 +124,7 @@ export const Hero42_TOUR: TourStep[] = [
     media: [
       {
         kind: "video",
-        src: "/42Hero/FirstTests.MOV",
+        src: "/42Hero/FirstTests.mp4",
         alt: "42Hero running live at inauguration",
         caption: "The day before inauguration: first full system tests.",
         aspect: "9/16",
