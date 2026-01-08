@@ -1,4 +1,4 @@
-import { DiagonalLens } from "../components/DiagonalLens";
+// import { DiagonalLens } from "../components/DiagonalLens";
 import { Me } from "../sections/Me";
 import { About } from "../sections/About";
 import { Highlights } from "../sections/Highlights";
@@ -10,7 +10,7 @@ import { TranslateJokeButton } from "../components/Traductor";
 export default function App() {
   return (
     <div className="min-h-screen bg-white text-black">
-      <DiagonalLens />
+      {/* <DiagonalLens /> */}
 
       <main className="relative">
         <div className="fixed top-6 right-6 z-50">
